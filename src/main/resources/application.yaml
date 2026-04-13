@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: my_webflux_server
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/my_webflux
+    username: postgres
+    password: 1234
+
+server:
+  error:
+    include-message: always

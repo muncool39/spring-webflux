@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: my_webflux_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: my_webflux
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+    ports:
+      - "5432:5432"
+    volumes:
+      - webflux_postgres_volume:/var/lib/postgresql
+
+volumes:
+  webflux_postgres_volume:
